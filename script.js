@@ -126,6 +126,13 @@
       desc: "Following damage from the Ditwah cyclone, I contributed to conducting UAV LiDAR drone surveys across 110 mitigation sites spanning Matale, Kandy, Kurunegala, Kegalle, Nuwara Eliya, and Badulla districts. These surveys supported mitigation design works for the Road Development Authority (RDA) and Sri Lanka Railways.",
       images: [
         { src: "assets/gallery/image6.jpeg", caption: "Nuwaraeliya 38 Mitigation Site reference map (SLD99)" },
+        { src: "assets/postcyclone/kandy-3.jpg", caption: "Kandy 3 Mitigation Site reference map & cross-sections (SLD99)" },
+        { src: "assets/postcyclone/nuwaraeliya-31.jpg", caption: "Nuwaraeliya 31 Mitigation Site reference map & cross-sections (SLD99)" },
+        { src: "assets/postcyclone/badulla-2-3.jpg", caption: "Badulla 2 & 3 Mitigation Site reference map (SLD99)" },
+        { src: "assets/postcyclone/hanguranketha-9.jpg", caption: "Hanguranketha 9 Mitigation Site reference map (SLD99)" },
+        { src: "assets/postcyclone/hanguranketha-21.jpg", caption: "Hanguranketha 21 Mitigation Site reference map (SLD99)" },
+        { src: "assets/postcyclone/hanguranketha-23-24.jpg", caption: "Hanguranketha 23 & 24 Mitigation Site reference map (SLD99)" },
+        { src: "assets/postcyclone/norwood-13.jpg", caption: "Norwood 13 Mitigation Site reference map (SLD99)" },
         { src: "assets/gallery/image5.jpeg", caption: "3D contour terrain model & cross-sectional profiles" },
         { src: "assets/hero-cross-section.jpg", caption: "Topographic contour & cross-section alignment map (01–04)" },
         { src: "assets/gallery/image1.jpeg", caption: "Badulla 28.3 LiDAR point cloud processing in DJI Terra" },
@@ -337,7 +344,7 @@
       desc: "In Kandy, I conducted UAV LiDAR surveys paired with GNSS ground control to capture detailed point clouds and aerial views for active site surveying and construction progress monitoring.",
       images: [
         { src: "assets/proj-kandy-monitoring.png", caption: "Aerial drone view of active construction site monitoring in Kandy" },
-        { src: "assets/hero-area.jpg", caption: "3D surface area measurement (Projection: 1,365.24 m² · Fitted: 1,709.42 m²)" }
+        { src: "assets/proj-kandy-progress.jpg", caption: "Multi-temporal UAV orthomosaic time-series tracking construction progress from earthworks to completion" }
       ],
       deliverables: [
         "High-resolution 3D models and Digital Terrain Models (DTMs)",
@@ -558,8 +565,13 @@
   });
   /* 9. Hero work showcase carousel */
   const heroSlides = Array.from(document.querySelectorAll(".hero-slide"));
-  const heroDots = Array.from(document.querySelectorAll(".hero-dot"));
+  const heroThumbs = Array.from(document.querySelectorAll(".hero-thumb"));
+  const heroPrev = document.querySelector(".hero-prev");
+  const heroNext = document.querySelector(".hero-next");
   const heroStage = document.querySelector(".hero-stage");
+  const heroCaptionTitle = document.getElementById("hero-caption-title");
+  const heroCaptionSub = document.getElementById("hero-caption-sub");
+  const heroCounter = document.getElementById("hero-counter");
 
   if (heroSlides.length > 0) {
     let slideIndex = 0;
@@ -568,7 +580,20 @@
     const showSlide = (idx) => {
       slideIndex = (idx + heroSlides.length) % heroSlides.length;
       heroSlides.forEach((slide, i) => slide.classList.toggle("active", i === slideIndex));
-      heroDots.forEach((dot, i) => dot.classList.toggle("active", i === slideIndex));
+      heroThumbs.forEach((thumb, i) => thumb.classList.toggle("active", i === slideIndex));
+
+      const activeSlide = heroSlides[slideIndex];
+      if (heroCaptionTitle && activeSlide) {
+        heroCaptionTitle.textContent = activeSlide.dataset.caption || "Featured Geospatial Output";
+      }
+      if (heroCaptionSub && activeSlide) {
+        heroCaptionSub.textContent = activeSlide.dataset.coord || "";
+      }
+      if (heroCounter) {
+        const cur = String(slideIndex + 1).padStart(2, "0");
+        const tot = String(heroSlides.length).padStart(2, "0");
+        heroCounter.textContent = `${cur} / ${tot}`;
+      }
     };
 
     const startAutoplay = () => {
@@ -576,18 +601,33 @@
       slideTimer = setInterval(() => showSlide(slideIndex + 1), 4500);
     };
 
-    heroDots.forEach((dot) => {
-      dot.addEventListener("click", () => {
-        showSlide(Number(dot.dataset.slide || 0));
+    heroThumbs.forEach((thumb) => {
+      thumb.addEventListener("click", () => {
+        showSlide(Number(thumb.dataset.slide || 0));
         startAutoplay();
       });
     });
+
+    if (heroPrev) {
+      heroPrev.addEventListener("click", () => {
+        showSlide(slideIndex - 1);
+        startAutoplay();
+      });
+    }
+
+    if (heroNext) {
+      heroNext.addEventListener("click", () => {
+        showSlide(slideIndex + 1);
+        startAutoplay();
+      });
+    }
 
     if (heroStage) {
       heroStage.addEventListener("mouseenter", () => clearInterval(slideTimer));
       heroStage.addEventListener("mouseleave", startAutoplay);
     }
 
+    showSlide(0);
     startAutoplay();
   }
 })();

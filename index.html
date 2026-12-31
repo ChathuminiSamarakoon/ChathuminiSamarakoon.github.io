@@ -105,7 +105,42 @@
               src="assets/hero-stockpile.png"
               alt="3D UAV LiDAR point cloud of industrial stockpile and transmission corridor"
               data-caption="UAV LiDAR Point Cloud"
-              data-coord="3D Terrain &amp; Structure"
+              data-coord="3D Terrain &amp; Corridor"
+            />
+            <img
+              class="hero-slide"
+              src="assets/hero-viaduct-3d.jpg"
+              alt="3D UAV LiDAR point cloud and elevation profile of curved mountain railway viaduct"
+              data-caption="3D Railway Viaduct Profile"
+              data-coord="High-Density Point Cloud"
+            />
+            <img
+              class="hero-slide"
+              src="assets/hero-viaduct-dem.jpg"
+              alt="Colorized UAV LiDAR elevation model of curved mountain railway viaduct and surrounding valley"
+              data-caption="Viaduct Elevation DEM"
+              data-coord="Canopy &amp; Structure Relief"
+            />
+            <img
+              class="hero-slide"
+              src="assets/hero-lidar-layers.jpg"
+              alt="Multi-layer UAV LiDAR processing comparing RGB orthophoto, LiDAR returns, height map, and DEM"
+              data-caption="Multi-Layer LiDAR Pipeline"
+              data-coord="RGB · Returns · Height · DEM"
+            />
+            <img
+              class="hero-slide"
+              src="assets/hero-landslide.jpg"
+              alt="High-resolution UAV orthomosaic of steep landslide scar and road corridor through forested hills"
+              data-caption="Landslide Corridor Mapping"
+              data-coord="High-Resolution UAV Orthophoto"
+            />
+            <img
+              class="hero-slide"
+              src="assets/hero-profile.jpg"
+              alt="3D landslide cross-sectional profile slice extracted from UAV LiDAR point cloud"
+              data-caption="Cross-Sectional Slope Profile"
+              data-coord="3D Terrain Slice Analysis"
             />
             <img
               class="hero-slide"
@@ -122,22 +157,71 @@
               data-coord="444 m &ndash; 843 m Relief"
             />
             <img
-              class="hero-slide hero-slide-soft"
+              class="hero-slide"
               src="assets/hero-area.jpg"
               alt="3D LiDAR surface area measurement showing projection area 1365.24 m2 and fitted area 1709.42 m2"
+              data-caption="3D Surface Area Analysis"
+              data-coord="Projection vs. Fitted Surface"
             />
             <img
-              class="hero-slide hero-slide-soft"
+              class="hero-slide"
               src="assets/hero-cross-section.jpg"
               alt="Topographic contour map with cross-section alignments 01 to 04"
+              data-caption="Topographic Contour &amp; Sections"
+              data-coord="Mitigation Alignment Map"
             />
+
+            <button class="hero-nav-btn hero-prev" type="button" aria-label="Previous geospatial model">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <button class="hero-nav-btn hero-next" type="button" aria-label="Next geospatial model">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+
+            <div class="hero-caption-bar">
+              <div>
+                <strong id="hero-caption-title">UAV LiDAR Point Cloud</strong>
+                <span id="hero-caption-sub">3D Terrain &amp; Corridor</span>
+              </div>
+              <span class="hero-counter" id="hero-counter">01 / 10</span>
+            </div>
           </div>
-          <div class="hero-dots" role="tablist" aria-label="Choose featured LiDAR model">
-            <button class="hero-dot active" type="button" data-slide="0" aria-label="Model 1: 3D Stockpile &amp; Corridor"></button>
-            <button class="hero-dot" type="button" data-slide="1" aria-label="Model 2: Hillside Slope Point Cloud"></button>
-            <button class="hero-dot" type="button" data-slide="2" aria-label="Model 3: Elevation DEM 444m to 843m"></button>
-            <button class="hero-dot" type="button" data-slide="3" aria-label="Model 4: 3D Surface Area Analysis"></button>
-            <button class="hero-dot" type="button" data-slide="4" aria-label="Model 5: Topographic Cross-Section Map"></button>
+
+          <div class="hero-thumbs" role="tablist" aria-label="Choose featured geospatial output">
+            <button class="hero-thumb active" type="button" data-slide="0" aria-label="Model 1: UAV LiDAR Point Cloud">
+              <img src="assets/hero-stockpile.png" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="1" aria-label="Model 2: 3D Railway Viaduct Profile">
+              <img src="assets/hero-viaduct-3d.jpg" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="2" aria-label="Model 3: Viaduct Elevation DEM">
+              <img src="assets/hero-viaduct-dem.jpg" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="3" aria-label="Model 4: Multi-Layer LiDAR Pipeline">
+              <img src="assets/hero-lidar-layers.jpg" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="4" aria-label="Model 5: Landslide Corridor Mapping">
+              <img src="assets/hero-landslide.jpg" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="5" aria-label="Model 6: Cross-Sectional Slope Profile">
+              <img src="assets/hero-profile.jpg" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="6" aria-label="Model 7: Hillside Slope Point Cloud">
+              <img src="assets/hero-slope.png" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="7" aria-label="Model 8: Digital Elevation Model">
+              <img src="assets/hero-dem.png" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="8" aria-label="Model 9: 3D Surface Area Analysis">
+              <img src="assets/hero-area.jpg" alt="" />
+            </button>
+            <button class="hero-thumb" type="button" data-slide="9" aria-label="Model 10: Topographic Contour Map">
+              <img src="assets/hero-cross-section.jpg" alt="" />
+            </button>
           </div>
         </figure>
       </div>
