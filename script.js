@@ -125,6 +125,7 @@
       title: "Post-Cyclone LiDAR Surveys for Mitigation Design",
       desc: "Following damage from the Ditwah cyclone, I contributed to conducting UAV LiDAR drone surveys across 110 mitigation sites spanning Matale, Kandy, Kurunegala, Kegalle, Nuwara Eliya, and Badulla districts. These surveys supported mitigation design works for the Road Development Authority (RDA) and Sri Lanka Railways.",
       images: [
+        { src: "assets/gallery/image4.jpeg", caption: "Norwood 13 Digital Elevation Model (DEM) & contour generation" },
         { src: "assets/gallery/image6.jpeg", caption: "Nuwaraeliya 38 Mitigation Site reference map (SLD99)" },
         { src: "assets/postcyclone/kandy-3.jpg", caption: "Kandy 3 Mitigation Site reference map & cross-sections (SLD99)" },
         { src: "assets/postcyclone/nuwaraeliya-31.jpg", caption: "Nuwaraeliya 31 Mitigation Site reference map & cross-sections (SLD99)" },
@@ -136,7 +137,6 @@
         { src: "assets/gallery/image5.jpeg", caption: "3D contour terrain model & cross-sectional profiles" },
         { src: "assets/hero-cross-section.jpg", caption: "Topographic contour & cross-section alignment map (01–04)" },
         { src: "assets/gallery/image1.jpeg", caption: "Badulla 28.3 LiDAR point cloud processing in DJI Terra" },
-        { src: "assets/gallery/image4.jpeg", caption: "Norwood 13 Digital Elevation Model (DEM) & contour generation" },
         { src: "assets/gallery/image3.jpeg", caption: "Kandasala 16A/16B ground-classified point cloud" }
       ],
       deliverables: [
