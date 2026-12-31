@@ -343,8 +343,8 @@
       title: "3D Site Surveying & Construction Monitoring",
       desc: "In Kandy, I conducted UAV LiDAR surveys paired with GNSS ground control to capture detailed point clouds and aerial views for active site surveying and construction progress monitoring.",
       images: [
-        { src: "assets/proj-kandy-monitoring.png", caption: "Aerial drone view of active construction site monitoring in Kandy" },
-        { src: "assets/proj-kandy-progress.jpg", caption: "Multi-temporal UAV orthomosaic time-series tracking construction progress from earthworks to completion" }
+        { src: "assets/proj-kandy-progress.jpg", caption: "Multi-temporal UAV orthomosaic time-series tracking construction progress from earthworks to completion" },
+        { src: "assets/proj-kandy-monitoring.png", caption: "Aerial drone view of active construction site monitoring in Kandy" }
       ],
       deliverables: [
         "High-resolution 3D models and Digital Terrain Models (DTMs)",
