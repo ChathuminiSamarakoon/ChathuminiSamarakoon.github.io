@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="GIS topographic land subdivision and settlement layout map">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1c2d3b" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dc"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#2f6f6a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4e948c" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="park" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7fa38c" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#527a66" stop-opacity="0.24"/>
+    </linearGradient>
+    <filter id="bldgShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="3" dy="4" stdDeviation="3" flood-color="#1c2d3b" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Ivory paper base & precision CAD grid -->
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Topographic contour bands -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40 90 C140 60, 260 170, 440 120 S760 40, 1000 110" stroke="#c98849" stroke-opacity="0.35" stroke-width="1.6"/>
+    <path d="M-40 135 C150 100, 280 215, 470 165 S780 85, 1000 155" stroke="#c98849" stroke-opacity="0.28" stroke-width="1.2"/>
+    <path d="M-40 180 C160 145, 300 260, 500 210 S800 130, 1000 200" stroke="#527a66" stroke-opacity="0.26" stroke-width="1.2"/>
+    <path d="M-40 225 C170 190, 320 305, 530 255 S820 175, 1000 245" stroke="#527a66" stroke-opacity="0.22" stroke-width="1.1"/>
+    <path d="M-40 315 C180 290, 340 390, 560 345 S820 280, 1000 330" stroke="#2f6f6a" stroke-opacity="0.22" stroke-width="1.1"/>
+    <path d="M-40 365 C190 340, 360 435, 590 390 S840 330, 1000 375" stroke="#2f6f6a" stroke-opacity="0.25" stroke-width="1.2"/>
+    <path d="M-40 415 C200 390, 380 480, 620 435 S860 375, 1000 420" stroke="#2f6f6a" stroke-opacity="0.3" stroke-width="1.5"/>
+    <path d="M-40 465 C220 440, 410 515, 650 475 S880 425, 1000 465" stroke="#1c2d3b" stroke-opacity="0.16" stroke-width="1.1"/>
+  </g>
+
+  <!-- Subtle high-elevation ridge zone -->
+  <path d="M560 -20 C680 60, 740 120, 880 95 L980 70 L980 -20 Z" fill="#c98849" fill-opacity="0.11"/>
+  <path d="M620 -20 C720 45, 790 85, 920 65 L980 50 L980 -20 Z" fill="#c98849" fill-opacity="0.11"/>
+
+  <!-- Water / Drainage buffer corridor -->
+  <path d="M-30 430 C160 395, 290 480, 490 430 S780 350, 990 395 L990 455 C780 408, 490 492, 290 525 C160 540, 60 485, -30 495 Z" fill="url(#water)"/>
+  <path d="M-30 452 C160 417, 290 502, 490 452 S780 372, 990 417" fill="none" stroke="#2f6f6a" stroke-opacity="0.55" stroke-width="2.2"/>
+  <path d="M-30 430 C160 395, 290 480, 490 430 S780 350, 990 395" fill="none" stroke="#2f6f6a" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="6 5"/>
+
+  <!-- Green community park / safe buffer zone -->
+  <path d="M365 205 C420 175, 515 170, 560 205 C590 232, 575 285, 520 302 C455 322, 385 310, 355 272 C335 245, 338 220, 365 205 Z" fill="url(#park)" stroke="#527a66" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- Tree canopy circles inside green corridor -->
+  <g fill="#527a66" fill-opacity="0.55">
+    <circle cx="408" cy="236" r="14"/>
+    <circle cx="428" cy="222" r="10"/>
+    <circle cx="445" cy="252" r="12"/>
+    <circle cx="496" cy="224" r="15"/>
+    <circle cx="520" cy="240" r="11"/>
+    <circle cx="508" cy="272" r="13"/>
+    <circle cx="388" cy="268" r="9"/>
+  </g>
+  <g fill="#3a5d4b" fill-opacity="0.5">
+    <circle cx="412" cy="236" r="4"/>
+    <circle cx="499" cy="224" r="4"/>
+    <circle cx="511" cy="272" r="3.5"/>
+    <circle cx="447" cy="252" r="3.5"/>
+  </g>
+
+  <!-- Land subdivision parcel boundaries -->
+  <g fill="#ffffff" fill-opacity="0.42" stroke="#1c2d3b" stroke-opacity="0.34" stroke-width="1.3">
+    <!-- West cluster parcels -->
+    <polygon points="105,155 190,138 206,202 122,220"/>
+    <polygon points="190,138 278,125 292,190 206,202"/>
+    <polygon points="122,220 206,202 222,272 140,292"/>
+    <polygon points="206,202 292,190 308,258 222,272"/>
+    <polygon points="148,308 234,290 250,356 168,374"/>
+    <polygon points="234,290 318,276 334,342 250,356"/>
+    <!-- East cluster parcels -->
+    <polygon points="622,155 710,138 724,205 636,222"/>
+    <polygon points="710,138 800,126 814,192 724,205"/>
+    <polygon points="642,240 728,224 742,290 656,308"/>
+    <polygon points="728,224 818,210 832,276 742,290"/>
+    <polygon points="665,322 752,306 765,364 678,382"/>
+  </g>
+
+  <!-- Curved planned access road network -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main collector road -->
+    <path d="M-20 305 C140 278, 280 265, 345 318 C410 370, 520 355, 625 282 C715 220, 825 185, 985 170" stroke="#1c2d3b" stroke-width="20"/>
+    <path d="M-20 305 C140 278, 280 265, 345 318 C410 370, 520 355, 625 282 C715 220, 825 185, 985 170" stroke="#f7f5ef" stroke-width="15"/>
+    <path d="M-20 305 C140 278, 280 265, 345 318 C410 370, 520 355, 625 282 C715 220, 825 185, 985 170" stroke="#2f6f6a" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="10 9"/>
+
+    <!-- Secondary spur roads -->
+    <path d="M298 286 C295 225, 290 170, 280 112" stroke="#1c2d3b" stroke-width="12"/>
+    <path d="M298 286 C295 225, 290 170, 280 112" stroke="#f7f5ef" stroke-width="8.5"/>
+
+    <path d="M625 282 C618 228, 610 176, 602 122" stroke="#1c2d3b" stroke-width="12"/>
+    <path d="M625 282 C618 228, 610 176, 602 122" stroke="#f7f5ef" stroke-width="8.5"/>
+  </g>
+
+  <!-- Minimalist white architectural building footprints -->
+  <g filter="url(#bldgShadow)" stroke="#1c2d3b" stroke-opacity="0.45" stroke-width="1.1">
+    <!-- West cluster houses -->
+    <polygon points="132,168 176,159 184,191 140,200" fill="#ffffff"/>
+    <polygon points="216,152 260,145 267,177 223,184" fill="#2f6f6a" fill-opacity="0.88"/>
+    <polygon points="148,232 192,223 199,254 155,263" fill="#ffffff"/>
+    <polygon points="232,216 276,209 283,240 239,247" fill="#ffffff"/>
+    <polygon points="175,318 218,309 225,339 182,348" fill="#ffffff"/>
+    <polygon points="260,302 302,295 309,325 267,332" fill="#1c2d3b" fill-opacity="0.86"/>
+    <!-- East cluster houses -->
+    <polygon points="648,167 692,158 699,190 655,199" fill="#ffffff"/>
+    <polygon points="736,150 780,143 787,174 743,181" fill="#ffffff"/>
+    <polygon points="668,252 712,243 719,274 675,283" fill="#527a66" fill-opacity="0.88"/>
+    <polygon points="755,235 799,227 806,258 762,266" fill="#ffffff"/>
+    <polygon points="690,331 734,322 741,351 697,360" fill="#ffffff"/>
+  </g>
+
+  <!-- Subtle survey control point markers -->
+  <g stroke="#1c2d3b" stroke-width="1.4" fill="#f7f5ef">
+    <circle cx="92" cy="118" r="5"/>
+    <circle cx="92" cy="118" r="1.5" fill="#c98849" stroke="none"/>
+    <circle cx="852" cy="108" r="5"/>
+    <circle cx="852" cy="108" r="1.5" fill="#c98849" stroke="none"/>
+    <circle cx="486" cy="126" r="5"/>
+    <circle cx="486" cy="126" r="1.5" fill="#2f6f6a" stroke="none"/>
+    <circle cx="566" cy="396" r="5"/>
+    <circle cx="566" cy="396" r="1.5" fill="#2f6f6a" stroke="none"/>
+  </g>
+
+  <!-- Minimalist geometric compass rose (no letters) -->
+  <g transform="translate(888, 62)" stroke="#1c2d3b" stroke-opacity="0.45" fill="none">
+    <circle r="20" stroke-width="1.2"/>
+    <line x1="0" y1="-25" x2="0" y2="25" stroke-width="1"/>
+    <line x1="-25" y1="0" x2="25" y2="0" stroke-width="1"/>
+    <polygon points="0,-16 4,0 0,-3 -4,0" fill="#2f6f6a" stroke="none"/>
+    <polygon points="0,16 4,0 0,3 -4,0" fill="#1c2d3b" fill-opacity="0.35" stroke="none"/>
+  </g>
+
+  <!-- Crisp frame border accent -->
+  <rect x="18" y="18" width="924" height="504" rx="8" fill="none" stroke="#1c2d3b" stroke-opacity="0.12" stroke-width="1"/>
+</svg>

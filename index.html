@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chathumini Samarakoon | Geospatial Scientist</title>
+  <meta
+    name="description"
+    content="Portfolio of S.M. Chathumini Samarakoon — Geospatial Scientist specializing in UAV LiDAR, photogrammetry, remote sensing, disaster risk management, and spatial planning in Sri Lanka."
+  />
+  <meta property="og:title" content="Chathumini Samarakoon | Geospatial Scientist" />
+  <meta
+    property="og:description"
+    content="GIS, UAV LiDAR, photogrammetry, remote sensing, and spatial planning for disaster risk reduction and community resilience."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Chathumini Samarakoon home">
+        <span class="brand-mark" aria-hidden="true">CS</span>
+        <span class="brand-text">
+          <span class="brand-name">Chathumini Samarakoon</span>
+          <span class="brand-role">Geospatial Scientist</span>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#work">Work</a>
+        <a href="#publications">Research</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Introduction">
+      <svg class="hero-contours" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M-80 540 C160 440, 320 620, 560 480 S920 260, 1280 390" />
+          <path d="M-80 500 C170 400, 340 580, 580 440 S940 220, 1280 350" />
+          <path d="M-80 460 C180 360, 360 540, 600 400 S960 180, 1280 310" />
+          <path d="M-80 600 C140 510, 300 660, 540 530 S900 320, 1280 450" />
+          <path d="M740 -40 C860 90, 820 210, 970 250 S1180 230, 1280 140" />
+          <path d="M790 -40 C900 70, 870 180, 1000 215 S1180 195, 1280 110" />
+          <path d="M840 -40 C940 50, 920 150, 1030 180 S1180 160, 1280 80" />
+        </g>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Reading the Earth.<br /><span>Shaping Safer Ground.</span></h1>
+          <blockquote class="hero-quote">
+            &ldquo;When we truly understand the land beneath our feet, we can plan with foresight, build with care, and protect the communities who call it home.&rdquo;
+          </blockquote>
+          <p class="hero-lead">
+            Applying UAV LiDAR, photogrammetry, remote sensing, and GIS to disaster risk reduction, infrastructure planning, and community resilience.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">
+              Explore Selected Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="assets/S_M_Chathumini_Samarakoon_CV.pdf" data-cv-link>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+              </svg>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-figure hero-showcase" aria-label="Featured geospatial work showcase">
+          <div class="hero-stage">
+            <img
+              class="hero-slide active"
+              src="assets/hero-stockpile.png"
+              alt="3D UAV LiDAR point cloud of industrial stockpile and transmission corridor"
+              data-caption="UAV LiDAR Point Cloud"
+              data-coord="3D Terrain &amp; Structure"
+            />
+            <img
+              class="hero-slide"
+              src="assets/hero-slope.png"
+              alt="High-density UAV LiDAR point cloud of steep hillside gullies"
+              data-caption="Hillside Slope &amp; Gully Mapping"
+              data-coord="Dense Canopy Penetration"
+            />
+            <img
+              class="hero-slide"
+              src="assets/hero-dem.png"
+              alt="Elevation digital elevation model spanning 444m to 843m"
+              data-caption="Digital Elevation Model"
+              data-coord="444 m &ndash; 843 m Relief"
+            />
+            <img
+              class="hero-slide hero-slide-soft"
+              src="assets/hero-area.jpg"
+              alt="3D LiDAR surface area measurement showing projection area 1365.24 m2 and fitted area 1709.42 m2"
+            />
+            <img
+              class="hero-slide hero-slide-soft"
+              src="assets/hero-cross-section.jpg"
+              alt="Topographic contour map with cross-section alignments 01 to 04"
+            />
+          </div>
+          <div class="hero-dots" role="tablist" aria-label="Choose featured LiDAR model">
+            <button class="hero-dot active" type="button" data-slide="0" aria-label="Model 1: 3D Stockpile &amp; Corridor"></button>
+            <button class="hero-dot" type="button" data-slide="1" aria-label="Model 2: Hillside Slope Point Cloud"></button>
+            <button class="hero-dot" type="button" data-slide="2" aria-label="Model 3: Elevation DEM 444m to 843m"></button>
+            <button class="hero-dot" type="button" data-slide="3" aria-label="Model 4: 3D Surface Area Analysis"></button>
+            <button class="hero-dot" type="button" data-slide="4" aria-label="Model 5: Topographic Cross-Section Map"></button>
+          </div>
+        </figure>
+      </div>
+
+      <div class="container hero-stats" aria-label="Career highlights">
+        <div class="stat-item">
+          <span class="stat-value">3+ Years</span>
+          <span class="stat-label">Geospatial &amp; Remote Sensing</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">Scientist</span>
+          <span class="stat-label">National Building Research Institute</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">Postgraduate</span>
+          <span class="stat-label">Master of Geoinformatics (Reading) &middot; University of Colombo</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">WLF7</span>
+          <span class="stat-label">Co-Authored Landslide Research</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header about-header reveal">
+          <p class="section-kicker">Profile &amp; Research Focus</p>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <aside class="profile-card reveal" aria-label="Professional profile summary">
+            <div class="profile-top">
+              <div class="profile-photo-wrap">
+                <img
+                  class="profile-photo"
+                  src="assets/profile.png"
+                  alt="Portrait of S.M. Chathumini Samarakoon"
+                  width="464"
+                  height="464"
+                />
+              </div>
+              <h3>S.M. Chathumini Samarakoon</h3>
+              <p class="profile-title">Geospatial Scientist</p>
+              <p class="profile-meta">Associate Member, Institute of Town Planners, Sri Lanka</p>
+            </div>
+
+            <div class="profile-facts">
+              <div>
+                <span class="fact-label">Current Role</span>
+                <span class="fact-value">Scientist, NBRI</span>
+              </div>
+              <div>
+                <span class="fact-label">Postgraduate</span>
+                <span class="fact-value">Master of Geoinformatics (Reading)</span>
+              </div>
+              <div>
+                <span class="fact-label">Languages</span>
+                <span class="fact-value">Sinhala &amp; English</span>
+              </div>
+            </div>
+
+            <div class="profile-links">
+              <a
+                class="icon-pill"
+                href="https://www.linkedin.com/in/chathumini-samarakoon"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-11 7H5.5v8.5H8V10Zm-1.25-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM18.5 13.7c0-2.55-1.36-3.74-3.18-3.74a2.74 2.74 0 0 0-2.48 1.36V10H10.5v8.5H13v-4.68c0-1.23.23-2.42 1.76-2.42 1.5 0 1.52 1.4 1.52 2.5v4.6h2.22v-4.8Z" />
+                </svg>
+                LinkedIn
+              </a>
+              <a class="icon-pill" href="mailto:chathumini139@gmail.com">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                Email
+              </a>
+            </div>
+          </aside>
+
+          <div class="about-content reveal">
+            <h3 class="about-lead">
+              Integrating field investigations, UAV remote sensing and spatial planning to support landslide risk reduction and resilient human settlements.
+            </h3>
+
+            <div class="about-bio">
+              <p>
+                I am a multidisciplinary <span class="bio-term">Geospatial Scientist</span> at the National Building Research Institute (NBRI), Sri Lanka. My work links field investigations, geospatial technologies and spatial analysis with practical planning decisions for hazard-prone landscapes and human settlements.
+              </p>
+              <p>
+                I conduct <span class="bio-term">UAV LiDAR</span>, photogrammetric, thermal and multispectral surveys to generate <span class="bio-term">3D terrain models</span> and hazard datasets for landslide mapping and mitigation planning. During the nationally important Cyclone Ditwah response, I surveyed 110 mitigation sites; beyond emergency response, I conduct surveys for construction monitoring, infrastructure risk assessments and thermal diagnostics.
+              </p>
+              <p>
+                I contribute to spatial planning through <span class="bio-term">Resettlement Action Plans</span> and GIS-based settlement layouts that support safer community relocation and recovery.
+              </p>
+              <p>
+                Building on my undergraduate degree in Town and Country Planning and ongoing postgraduate studies in Geoinformatics, my research focuses on <span class="bio-term">geospatial modelling</span> and <span class="bio-term">remote sensing</span> for landslide risk reduction and climate resilience. I also teach applied GIS and disaster risk reduction workflows to public-sector officers and practitioners.
+              </p>
+            </div>
+
+            <div class="about-highlights" aria-label="Verified professional highlights">
+              <div class="highlight-item">
+                <span class="highlight-value">120+</span>
+                <span class="highlight-label">UAV Survey Sites</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-value">90+</span>
+                <span class="highlight-label">Professionals Trained</span>
+              </div>
+            </div>
+
+            <div class="expertise-block">
+              <p class="expertise-heading">Core Areas of Expertise</p>
+              <div class="pillar-grid">
+                <article class="pillar-card">
+                  <div class="pillar-head">
+                    <span class="pillar-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3 3.5 7.75 12 12.5l8.5-4.75L12 3Z" />
+                        <path d="M3.5 12.25 12 17l8.5-4.75" />
+                        <path d="M3.5 16.5 12 21.25l8.5-4.75" />
+                      </svg>
+                    </span>
+                    <span class="pillar-num">01</span>
+                  </div>
+                  <h4>Geospatial Analysis, UAV Mapping &amp; 3D Modelling</h4>
+                  <p>GIS workflows, remote sensing, UAV LiDAR, photogrammetry, classified point clouds, thermal imaging and 3D terrain reconstruction.</p>
+                </article>
+
+                <article class="pillar-card">
+                  <div class="pillar-head">
+                    <span class="pillar-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m3 18 6-9 4.5 5.5 3.5-4.5 4 8H3Z" />
+                        <path d="M3 21h18" />
+                      </svg>
+                    </span>
+                    <span class="pillar-num">02</span>
+                  </div>
+                  <h4>Disaster Risk &amp; Climate Resilience</h4>
+                  <p>Landslide susceptibility assessment, multi-district hazard mapping, post-disaster investigations and risk-informed decision-making.</p>
+                </article>
+
+                <article class="pillar-card">
+                  <div class="pillar-head">
+                    <span class="pillar-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7" rx="1" />
+                        <rect x="14" y="3" width="7" height="7" rx="1" />
+                        <rect x="3" y="14" width="7" height="7" rx="1" />
+                        <path d="M14 17.5h7M17.5 14v7" />
+                      </svg>
+                    </span>
+                    <span class="pillar-num">03</span>
+                  </div>
+                  <h4>Spatial Planning &amp; Human Settlements</h4>
+                  <p>Land suitability analysis, settlement layout design, resettlement planning and climate-resilient urban and regional development.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Equipment Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Technical Capabilities</p>
+          <h2>Software, Systems &amp; Field Equipment</h2>
+          <p class="section-sub">Hands-on proficiency across enterprise UAV platforms, LiDAR/thermal payloads, and industry-standard geospatial software.</p>
+        </div>
+
+        <div class="skills-two-col">
+          <!-- Left: UAV & Hardware Showcase Card -->
+          <article class="skill-panel skill-panel-visual reveal">
+            <div class="skill-banner">
+              <img
+                src="assets/skills-uav.jpg"
+                alt="Enterprise RTK surveying drone with LiDAR payload flying above highland terrain with GNSS survey rover"
+                loading="lazy"
+              />
+              <div class="skill-banner-overlay">
+                <h3>UAV Systems &amp; Surveying Equipment</h3>
+                <p>Experienced in flying these enterprise UAV platforms and operating LiDAR, optical, thermal, and GNSS survey equipment in the field.</p>
+              </div>
+            </div>
+
+            <div class="skill-panel-body">
+              <div class="skill-groups">
+                <div class="skill-group">
+                  <div class="skill-group-head">
+                    <span class="skill-cat-icon icon-slate" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="6" cy="6" r="2.5" />
+                        <circle cx="18" cy="6" r="2.5" />
+                        <circle cx="6" cy="18" r="2.5" />
+                        <circle cx="18" cy="18" r="2.5" />
+                        <path d="m8 8 8 8M16 8l-8 8" />
+                        <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="currentColor" />
+                      </svg>
+                    </span>
+                    <span class="skill-group-label">UAV Platforms</span>
+                  </div>
+                  <div class="tool-grid">
+                    <span class="tool-chip chip-equip">DJI Matrice 400</span>
+                    <span class="tool-chip chip-equip">DJI Matrice 350 RTK</span>
+                    <span class="tool-chip chip-equip">DJI Matrice 4T</span>
+                    <span class="tool-chip chip-equip">DJI Mavic 3E</span>
+                    <span class="tool-chip chip-equip">Mavic 3 Multispectral</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <div class="skill-group-head">
+                    <span class="skill-cat-icon icon-slate" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3" />
+                        <path d="M5 7h2l2-3h6l2 3h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" />
+                      </svg>
+                    </span>
+                    <span class="skill-group-label">LiDAR, Optical &amp; Thermal Payloads</span>
+                  </div>
+                  <div class="tool-grid">
+                    <span class="tool-chip chip-equip">Zenmuse L2 &amp; L3</span>
+                    <span class="tool-chip chip-equip">Zenmuse P1</span>
+                    <span class="tool-chip chip-equip">Zenmuse H20T &amp; H30T</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <div class="skill-group-head">
+                    <span class="skill-cat-icon icon-slate" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="2" />
+                        <path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14" />
+                      </svg>
+                    </span>
+                    <span class="skill-group-label">GNSS Survey Control</span>
+                  </div>
+                  <div class="tool-grid">
+                    <span class="tool-chip chip-equip">Toknav P30 Pro GNSS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right: Software Showcase Card -->
+          <article class="skill-panel skill-panel-visual reveal">
+            <div class="skill-banner">
+              <div class="skill-banner-mosaic" aria-label="Sample geospatial software outputs">
+                <img src="assets/gallery/image4.jpeg" alt="Digital Elevation Model and contour output in DJI Terra" loading="lazy" />
+                <img src="assets/gallery/image1.jpeg" alt="Classified LiDAR point cloud processing output" loading="lazy" />
+                <img src="assets/gallery/image19.jpeg" alt="3D perspective terrain model with elevation profile" loading="lazy" />
+                <img src="assets/gallery/image34.jpeg" alt="3D contour and terrain surface modelling output" loading="lazy" />
+              </div>
+              <div class="skill-banner-overlay">
+                <h3>Geospatial &amp; Modelling Software</h3>
+                <p>Hands-on experience with these geospatial and modelling software platforms to process survey data and support spatial decision-making.</p>
+              </div>
+            </div>
+
+            <div class="skill-panel-body">
+              <div class="skill-groups">
+                <div class="skill-group">
+                  <div class="skill-group-head">
+                    <span class="skill-cat-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3 3 7.5 12 12l9-4.5L12 3Z" />
+                        <path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" />
+                      </svg>
+                    </span>
+                    <span class="skill-group-label">GIS &amp; Spatial Analysis</span>
+                  </div>
+                  <div class="tool-grid">
+                    <span class="tool-chip">ArcGIS Pro</span>
+                    <span class="tool-chip">ArcMap</span>
+                    <span class="tool-chip">QGIS</span>
+                    <span class="tool-chip">Global Mapper</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <div class="skill-group-head">
+                    <span class="skill-cat-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                        <path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12" />
+                      </svg>
+                    </span>
+                    <span class="skill-group-label">Photogrammetry &amp; Reality Capture</span>
+                  </div>
+                  <div class="tool-grid">
+                    <span class="tool-chip">Agisoft Metashape Pro</span>
+                    <span class="tool-chip">DJI Terra</span>
+                    <span class="tool-chip">Pix4D</span>
+                    <span class="tool-chip">Bentley ContextCapture</span>
+                  </div>
+                </div>
+
+                <div class="skill-group-pair">
+                  <div class="skill-group">
+                    <div class="skill-group-head">
+                      <span class="skill-cat-icon" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <circle cx="6" cy="7" r="1.5" />
+                          <circle cx="12" cy="5" r="1.5" />
+                          <circle cx="18" cy="8" r="1.5" />
+                          <circle cx="8" cy="14" r="1.5" />
+                          <circle cx="15" cy="13" r="1.5" />
+                          <circle cx="11" cy="19" r="1.5" />
+                        </svg>
+                      </span>
+                      <span class="skill-group-label">Point Cloud Processing</span>
+                    </div>
+                    <div class="tool-grid">
+                      <span class="tool-chip">Terrasolid</span>
+                      <span class="tool-chip">CloudCompare</span>
+                    </div>
+                  </div>
+
+                  <div class="skill-group">
+                    <div class="skill-group-head">
+                      <span class="skill-cat-icon" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M3 20 20 3M8 20h12V8" />
+                        </svg>
+                      </span>
+                      <span class="skill-group-label">CAD &amp; 3D Modelling</span>
+                    </div>
+                    <div class="tool-grid">
+                      <span class="tool-chip">AutoCAD</span>
+                      <span class="tool-chip">SketchUp</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey / Experience & Education Section -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Experience &amp; Education</p>
+          <h2>My Journey</h2>
+        </div>
+
+        <div class="journey-stack">
+          <!-- 1. Work Experience -->
+          <div class="journey-block reveal">
+            <h3 class="journey-col-title">Work Experience</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <span class="timeline-date">Nov 2024 &ndash; Present</span>
+                    <span class="timeline-badge badge-active">Current</span>
+                  </div>
+                  <h4>Scientist</h4>
+                  <p class="timeline-org">National Building Research Institute</p>
+                  <ul class="timeline-list">
+                    <li>Conduct high-precision UAV LiDAR and photogrammetric surveys for post-disaster assessments, infrastructure planning, and mitigation design.</li>
+                    <li>Process LiDAR point clouds and aerial imagery to produce orthomosaics, DTMs, DSMs, and 3D terrain models.</li>
+                    <li>Perform thermal and multispectral surveys for hotspot detection, surface temperature mapping, and vegetation health assessment.</li>
+                    <li>Assess landslide susceptibility and site suitability for proposed development projects.</li>
+                    <li>Design and deliver technical training in GIS, remote sensing, UAV operations, and geospatial data processing.</li>
+                    <li>Develop land subdivision and settlement layout plans using GIS-based terrain analysis, and prepare Resettlement Action Plans (RAPs) for disaster-affected and at-risk communities.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <span class="timeline-date">Apr 2023 &ndash; Oct 2024</span>
+                  </div>
+                  <h4>Spatial Data Analyst</h4>
+                  <p class="timeline-org">Geoinformatics International (Pvt) Ltd</p>
+                  <ul class="timeline-list">
+                    <li>Processed UAV and satellite imagery to generate 2D maps, 3D models, terrain datasets, and geospatial features for engineering and planning applications.</li>
+                    <li>Conducted volumetric analysis and stockpile quantification using aerial photogrammetry for inventory verification.</li>
+                    <li>Performed land use mapping, vegetation analysis, and tree counting to support plantation planning and resource management.</li>
+                  </ul>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- 2. Education -->
+          <div class="journey-block reveal">
+            <h3 class="journey-col-title">Education</h3>
+            <ol class="timeline timeline-edu">
+              <li class="timeline-item">
+                <div class="timeline-marker marker-edu" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <span class="timeline-date">2024 &ndash; 2025</span>
+                    <span class="timeline-badge badge-edu">Postgraduate</span>
+                  </div>
+                  <h4>Master of Geoinformatics (Reading)</h4>
+                  <p class="timeline-org">University of Colombo, Sri Lanka</p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker marker-edu" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <span class="timeline-date">2018 &ndash; 2022</span>
+                    <span class="timeline-badge badge-edu">Undergraduate</span>
+                  </div>
+                  <h4>BSc (Hons) in Town and Country Planning</h4>
+                  <p class="timeline-org">University of Moratuwa, Sri Lanka</p>
+                  <p class="timeline-note">Second Class Upper Division &middot; GPA 3.64</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- 3. Professional Membership -->
+          <div class="journey-block reveal">
+            <h3 class="journey-col-title">Professional Membership</h3>
+            <div class="membership-card">
+              <span class="credential-year">Member</span>
+              <div>
+                <strong>Associate Member</strong>
+                <span>Institute of Town Planners, Sri Lanka</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Additional Qualifications -->
+          <div class="journey-block reveal">
+            <h3 class="journey-col-title">Additional Qualifications</h3>
+            <div class="qualifications-grid">
+              <div class="qual-card">
+                <span class="credential-year">2023</span>
+                <strong>Certificate in AutoCAD</strong>
+                <span>Ridma Design Academy</span>
+              </div>
+              <div class="qual-card">
+                <span class="credential-year">2015</span>
+                <strong>Diploma in IT with E-Commerce</strong>
+                <span>ESOFT Metro Campus</span>
+              </div>
+              <div class="qual-card">
+                <span class="credential-year">2015</span>
+                <strong>Diploma in English</strong>
+                <span>ESOFT Metro Campus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Applied Portfolio</p>
+          <h2>Projects &amp; Field Work</h2>
+          <p class="section-sub">Real-world UAV LiDAR, photogrammetry, thermal, bathymetric, and GIS capacity-building projects I have led or contributed to across Sri Lanka. Click any card for full scope, findings, and tools.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by discipline">
+          <button class="filter-btn active" type="button" data-filter="all">All (9)</button>
+          <button class="filter-btn" type="button" data-filter="lidar">UAV &amp; LiDAR</button>
+          <button class="filter-btn" type="button" data-filter="disaster-risk">Disaster Risk</button>
+          <button class="filter-btn" type="button" data-filter="thermal-bathymetric">Thermal &amp; Bathymetric</button>
+          <button class="filter-btn" type="button" data-filter="training">Training &amp; Capacity</button>
+        </div>
+
+        <div class="work-grid work-grid-3">
+          <article
+            class="work-card reveal"
+            data-tags="lidar disaster-risk"
+            data-modal-id="cyclone110"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Post-Cyclone LiDAR Surveys across 110 Mitigation Sites"
+          >
+            <div class="work-media work-media-contain">
+              <img src="assets/gallery/image6.jpeg" alt="Nuwaraeliya 38 Mitigation Site reference map (SLD99) from post-cyclone LiDAR survey" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Post-Cyclone LiDAR Surveys for Mitigation Design</h3>
+              <p>I contributed to conducting UAV LiDAR surveys across 110 Ditwah cyclone-damaged sites in six districts, delivering DTMs, classified point clouds, contours, 3D tile models, and AutoCAD base data for RDA and Sri Lanka Railways mitigation works.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="lidar disaster-risk"
+            data-modal-id="damageReports"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for District-Wide Landslide Damage Assessment Reports"
+          >
+            <div class="work-media work-media-contain">
+              <img src="assets/proj-damage-assessment.jpg" alt="Kandy District 2025 Landslide Damage Assessment cover" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>District-Wide Landslide Damage Assessments</h3>
+              <p>Between Nov 2025 and May 2026, I carried out LiDAR and multispectral drone surveys across six districts to compile damage assessment reports covering building impacts, landslide profiles, and economic losses.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="lidar disaster-risk"
+            data-modal-id="ihpResettlement"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Indian Housing Resettlement Project"
+          >
+            <div class="work-media">
+              <img src="assets/proj-ihp-lidar.jpg" alt="3D terrain perspective and elevation profile for Indian Housing Resettlement Project site" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Indian Housing Resettlement Project</h3>
+              <p>High-resolution UAV LiDAR and photogrammetry surveys across highland resettlement sites in Badulla, Nuwara Eliya, and Kandy to generate DTMs for slope stabilisation and housing layouts.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="thermal-bathymetric disaster-risk"
+            data-modal-id="karadiyanaThermal"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Radiometric Thermal Drone Assessment at Karadiyana"
+          >
+            <div class="work-media">
+              <img src="assets/proj-karadiyana-thermal.jpg" alt="Karadiyana Dump Site Day 01 radiometric thermal analysis map" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Radiometric Thermal Assessment: Karadiyana Site</h3>
+              <p>Following the Karadiyana fire incident, multi-temporal radiometric thermal drone surveys were conducted to identify subsurface combustion hotspots, map heat zones, and support site stabilisation monitoring.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="lidar thermal-bathymetric"
+            data-modal-id="maOyaBathymetric"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Integrated Aerial and Bathymetric DTM Mapping at Ma Oya"
+          >
+            <div class="work-media">
+              <img src="assets/proj-bathymetric-dtm.jpg" alt="Integrated aerial LiDAR and bathymetric contour DTM at Ma Oya Bambukuliya" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Integrated Aerial &amp; Bathymetric DTM: Ma Oya</h3>
+              <p>At the Bambukuliya Water Treatment Plant, I stitched aerial UAV LiDAR terrain data with underwater bathymetric survey points into one unified model for flood modelling and riverbank protection design.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="training"
+            data-modal-id="qgisCourse"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for QGIS Short-Term Certificate Course"
+          >
+            <div class="work-media">
+              <img src="assets/proj-qgis-course.jpg" alt="QGIS Short-Term Certificate Course banner" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>QGIS Short-Term Certificate Course</h3>
+              <p>I contributed as a lecturer in a 12-hour, 4-day QGIS certificate program for 62 participants, teaching geoprocessing, map layouts, raster analysis, QField mobile capture, and QGIS Cloud.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="training disaster-risk"
+            data-modal-id="drrCapacity"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for GIS for Disaster Risk Reduction Planning Training"
+          >
+            <div class="work-media">
+              <img class="img-top" src="assets/proj-drr-training.jpg" alt="GIS for Disaster Risk Reduction Planning training workshop participants" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>GIS for Disaster Risk Reduction Planning</h3>
+              <p>I lectured in a hands-on DRR capacity-building programme for 30+ officers from District Secretariats, DMC, and NDRSC, focusing on QGIS, Google Earth Pro, and open spatial data.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="lidar"
+            data-modal-id="kandyMonitoring"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for 3D Site Surveying and Construction Monitoring in Kandy"
+          >
+            <div class="work-media">
+              <img src="assets/proj-kandy-monitoring.png" alt="Aerial drone view of lakeside construction site monitoring in Kandy" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>3D Site Surveying &amp; Construction Monitoring</h3>
+              <p>In Kandy, I used UAV LiDAR and GNSS ground control to produce high-resolution 3D site models, DTMs, and elevation profiles supporting construction planning and progress tracking.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+
+          <article
+            class="work-card reveal"
+            data-tags="lidar disaster-risk"
+            data-modal-id="conceptualSubdivision"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Conceptual Land Subdivision and Resettlement Planning in Nuwara Eliya and Badulla Districts"
+          >
+            <div class="work-media work-media-contain">
+              <img src="assets/gallery/subdiv-plan-1.jpg" alt="Conceptual Land Subdivision Plan over UAV orthomosaic" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Conceptual Land Subdivision &amp; Resettlement Planning</h3>
+              <p>Field investigations, UAV drone mapping, slope and surface drainage analysis, and landslide hazard review across Nuwara Eliya and Badulla districts to design disaster-resilient settlement subdivision plans.</p>
+              <span class="work-link">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research / Publication Section -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Research &amp; Recognition</p>
+          <h2>Featured Publication</h2>
+        </div>
+
+        <article class="pub-card reveal">
+          <div class="pub-meta">
+            <span class="pub-venue">7th World Landslide Forum (WLF7)</span>
+            <span class="pub-type">Scientific Program</span>
+          </div>
+          <h3>UAV-LiDAR Integrated Approach for Rapid Landslide Assessment and Structural Counter Measure Designs</h3>
+          <p class="pub-authors">
+            Dhanushka Jayathilake, <strong>Chathumini Samarakoon</strong>, Sandun Chathuranga &amp; Sashinika Perera
+          </p>
+          <p class="pub-summary">
+            Co-authored research presented in connection with the National Building Research Organisation (NBRO), demonstrating integrated UAV-LiDAR workflows for rapid post-landslide evaluation and engineering countermeasure design.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-band" id="contact">
+      <svg class="contact-contours" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M-60 320 C180 240, 380 390, 620 270 S980 120, 1260 220" />
+          <path d="M-60 280 C200 200, 400 350, 640 230 S1000 80, 1260 180" />
+          <path d="M-60 240 C220 160, 420 310, 660 190 S1020 40, 1260 140" />
+        </g>
+      </svg>
+
+      <div class="container contact-inner reveal">
+        <p class="section-kicker kicker-light">Get in Touch</p>
+        <h2>Let&rsquo;s Connect on Geospatial &amp; Planning Work</h2>
+        <p class="contact-lead">
+          Open to collaborations, research discussions, technical training, and opportunities in UAV mapping, disaster risk reduction, and spatial planning.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-label">Email</span>
+            <a class="contact-value" href="mailto:chathumini139@gmail.com">chathumini139@gmail.com</a>
+            <button class="copy-btn" type="button" data-copy="chathumini139@gmail.com">Copy email</button>
+          </div>
+
+          <a
+            class="contact-card contact-card-link"
+            href="https://www.linkedin.com/in/chathumini-samarakoon"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/chathumini-samarakoon</span>
+            <span class="contact-action">Connect on LinkedIn &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 S.M. Chathumini Samarakoon &middot; Geospatial Portfolio</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="work-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <p class="modal-kicker" id="modal-kicker"></p>
+      <h3 id="modal-title"></h3>
+
+      <div class="modal-gallery" id="modal-gallery" hidden>
+        <div class="modal-stage">
+          <img id="modal-main-img" src="" alt="" />
+        </div>
+        <p class="modal-img-caption" id="modal-img-caption"></p>
+        <div class="modal-thumbs" id="modal-thumbs"></div>
+      </div>
+
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-cols">
+        <div>
+          <h4>Key Deliverables &amp; Highlights</h4>
+          <ul id="modal-deliverables"></ul>
+        </div>
+        <div id="modal-reports-group" hidden>
+          <h4 id="modal-reports-heading">Assessment Reports</h4>
+          <div class="modal-reports-grid" id="modal-reports"></div>
+        </div>
+        <div class="modal-tech-split">
+          <div id="modal-equipment-group">
+            <h4>Equipment</h4>
+            <div class="tag-list tag-list-equip" id="modal-equipment"></div>
+          </div>
+          <div id="modal-software-group">
+            <h4>Software</h4>
+            <div class="tag-list" id="modal-software"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js?v=8"></script>
+</body>
+</html>
